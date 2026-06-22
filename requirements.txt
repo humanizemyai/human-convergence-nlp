@@ -1,0 +1,4 @@
+numpy
+httpx
+matplotlib
+# stdlib only otherwise (xml.etree, re, json)

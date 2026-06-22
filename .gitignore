@@ -1,0 +1,8 @@
+# Raw corpus (22 MB) is reproducible from the arXiv API via src/fetch_arxiv.py — not committed.
+data/raw/
+paper/_preview_*.png
+paper/*.rendered.html
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
